@@ -1,18 +1,18 @@
-=== NPC Sold Count Badge for WooCommerce ===
+=== NPC Sold Count Badge for WooCommerce – Show Units Sold & Total Sales Count ===
 Contributors: noamnpc
-Tags: woocommerce, sold count, social proof, product page, sales
+Tags: sold count, units sold, total sales, sales badge, social proof
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Show "12 sold" on the product page, from WooCommerce's own sales figure, once a product has sold enough.
+Show the sold count of a WooCommerce product: "12 sold" on the product page, from the real total sales, once it has sold enough.
 
 == Description ==
 
-Shoppers trust what others have bought. NPC shows one short message on the product page, such as "12 sold", only once the real sales figure that WooCommerce keeps for the product reaches the minimum you set.
+Show the number of units sold on the WooCommerce product page. Shoppers trust what others have bought, so this sold count badge prints one short message, such as "12 sold", once the product's real total sales reach the minimum you set.
 
 * **A minimum**: the badge stays hidden until the product has sold at least this many.
 * **Your words**: edit the message; {count} becomes the number sold.
@@ -96,6 +96,10 @@ No, only on the single product page.
 Nothing. The plugin saves one setting, and deleting the plugin removes it.
 
 == Changelog ==
+
+= 0.1.1 =
+* Right-to-left stores: a message written in a left-to-right language now keeps its number and punctuation in order.
+* Tested with WordPress 7.2 and WooCommerce 11.4.
 
 = 0.1.0 =
 * First release.

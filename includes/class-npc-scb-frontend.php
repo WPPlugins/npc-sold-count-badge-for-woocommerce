@@ -56,7 +56,7 @@ class NPC_SCB_Frontend {
 		$color = $color ? $color : '#2e7d32';
 
 		return sprintf(
-			'<p class="npc-scb" role="status" style="margin:0 0 1em;font-weight:600;color:%1$s">%2$s</p>',
+			'<p class="npc-scb" role="status" style="margin:0 0 1em;font-weight:600;color:%1$s"><span dir="auto">%2$s</span></p>',
 			esc_attr( $color ),
 			esc_html( str_replace( '{count}', (string) $count, $s['message'] ) )
 		);
